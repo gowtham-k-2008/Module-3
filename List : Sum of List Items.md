@@ -10,12 +10,15 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 ```
-numbers = [10, 20, 30, 40, 50]
-total = sum(numbers)
-print("Sum of list items:", total)
+def createlist(N):
+    lst = [i for i in range(1, N, 2)]
+    print("List =", lst)
+    print("Sum of the list =", sum(lst))
 ```
 
 ## Output
-Sum of list items: 150
+<img width="647" height="162" alt="image" src="https://github.com/user-attachments/assets/827e8eb0-0972-4356-a929-6e72e9433263" />
+
+
 ## Result
 Thus, the Python program to calculate the sum of all elements in a list was executed and verified successfully.
