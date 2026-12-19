@@ -27,6 +27,8 @@ for i in items:
 print(l1)
 ```
 ## Output
-['goal', 'sit']
+<img width="368" height="90" alt="image" src="https://github.com/user-attachments/assets/a4c8a64c-a657-4a12-8d08-48c6b9725a22" />
+
+
 ## Result
 Thus, the Python program to filter words without the letter 'e' using regular expressions was executed and verified successfully.
